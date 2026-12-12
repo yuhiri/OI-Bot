@@ -68,7 +68,7 @@ httpx==0.29.0
     #   nonebot2
 hyperframe==6.1.0
     # via h2
-idna==3.21
+idna==3.22
     # via
     #   anyio
     #   httpx
