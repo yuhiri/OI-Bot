@@ -75,7 +75,7 @@ idna==3.22
     #   yarl
 importlib-metadata==10.2.0
     # via nonebot-plugin-alconna
-linkify-it-py==2.2.1
+linkify-it-py==2.2.3
     # via markdown-it-py
 loguru==0.8.0
     # via nonebot2
