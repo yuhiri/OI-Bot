@@ -177,7 +177,7 @@ rich==15.0.0
     # via
     #   nonebot-plugin-whateat-pic
     #   textual
-starlette==1.10.0
+starlette==1.11.2
     # via fastapi
 tarina==0.8.0
     # via
