@@ -16,7 +16,7 @@ anyio==4.16.0
     #   nonebot2
     #   starlette
     #   watchfiles
-apscheduler==3.11.3
+apscheduler==3.11.4
     # via nonebot-plugin-apscheduler
 arclet-alconna==1.8.44
     # via
