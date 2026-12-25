@@ -125,7 +125,7 @@ nonebot-plugin-waiter==0.8.1
     # via nonebot-plugin-alconna
 nonebot-plugin-whateat-pic==1.5.10
     # via oi-bot (pyproject.toml)
-nonebot2==2.5.0
+nonebot2==2.6.0
     # via
     #   oi-bot (pyproject.toml)
     #   nonebot-adapter-console
