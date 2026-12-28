@@ -167,7 +167,7 @@ pygments==2.21.1
     #   textual
 pygtrie==2.6.2
     # via nonebot2
-python-dotenv==1.2.4
+python-dotenv==1.2.5
     # via
     #   nonebot2
     #   uvicorn
